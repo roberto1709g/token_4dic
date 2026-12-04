@@ -1,0 +1,1 @@
+# Reglas ProGuard reservadas para futuras versiones.\n
